@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thewebster0326.github.io/jeromes-carpet-cleaning/sitemap.xml
