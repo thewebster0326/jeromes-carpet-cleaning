@@ -35,11 +35,12 @@ if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('Intersec
   revealItems.forEach((el) => observer.observe(el));
 }
 
-document.getElementById('year').textContent = new Date().getFullYear();
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 const form = document.getElementById('quote-form');
 const formError = document.getElementById('form-error');
-form.addEventListener('submit', (e) => {
+if (form) form.addEventListener('submit', (e) => {
   e.preventDefault();
   const data = new FormData(form);
   const name = (data.get('name') || '').toString().trim();
@@ -62,6 +63,7 @@ form.addEventListener('submit', (e) => {
 });
 
 const lightbox = document.getElementById('lightbox');
+if (lightbox) {
 const lbImg = lightbox.querySelector('img');
 const items = [...document.querySelectorAll('.g-item')];
 let current = 0;
@@ -80,3 +82,4 @@ lightbox.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') showPhoto(current - 1);
   if (e.key === 'ArrowRight') showPhoto(current + 1);
 });
+}

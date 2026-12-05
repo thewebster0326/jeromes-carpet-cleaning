@@ -1,2 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/services/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/carpet-cleaning/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/upholstery-cleaning/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/mattress-cleaning/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/rug-cleaning/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/commercial-cleaning/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/our-work/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/service-areas/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/areas/northern-suburbs/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/areas/southern-suburbs/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/areas/atlantic-seaboard/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/areas/city-bowl/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/areas/west-coast/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/areas/far-south/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/about/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/faq/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://thewebster0326.github.io/jeromes-carpet-cleaning/contact/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+</urlset>
