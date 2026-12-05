@@ -60,3 +60,23 @@ form.addEventListener('submit', (e) => {
   ].filter(Boolean).join('\n');
   window.open(`https://wa.me/27813128926?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
 });
+
+const lightbox = document.getElementById('lightbox');
+const lbImg = lightbox.querySelector('img');
+const items = [...document.querySelectorAll('.g-item')];
+let current = 0;
+function showPhoto(i) {
+  current = (i + items.length) % items.length;
+  const img = items[current].querySelector('img');
+  lbImg.src = items[current].dataset.full;
+  lbImg.alt = img.alt;
+}
+items.forEach((item, i) => item.addEventListener('click', () => { showPhoto(i); lightbox.showModal(); }));
+lightbox.querySelector('.lb-close').addEventListener('click', () => lightbox.close());
+lightbox.querySelector('.lb-prev').addEventListener('click', () => showPhoto(current - 1));
+lightbox.querySelector('.lb-next').addEventListener('click', () => showPhoto(current + 1));
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.close(); });
+lightbox.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') showPhoto(current - 1);
+  if (e.key === 'ArrowRight') showPhoto(current + 1);
+});
